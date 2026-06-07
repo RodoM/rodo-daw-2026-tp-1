@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suscripción - El Pellegrini</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/subscription.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand-bar">
+      <a href="index.html" class="brand-name">El Pellegrini</a>
+      <time class="brand-date" datetime="2026-05-25">Lunes, 25 de mayo de 2026</time>
+      <button class="hamburger" aria-label="Abrir menú">&#9776;</button>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">Política</a></li>
+        <li><a href="#">Economía</a></li>
+        <li><a href="#">Deportes</a></li>
+        <li><a href="#">Espectáculos</a></li>
+        <li><a href="#">Sociedad</a></li>
+        <li><a href="#">Internacional</a></li>
+        <li><a href="#">Opinión</a></li>
+        <li><a href="subscription.html">Suscripción</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <section class="subscription">
+        <h2 class="form-title section-title" id="form-title">HOLA</h2>
+
+        <form id="subscription-form" novalidate>
+
+          <div class="form-field">
+            <label for="nombreCompleto">Nombre completo</label>
+            <input type="text" id="nombreCompleto" name="nombreCompleto" autocomplete="name">
+            <span class="error-message" id="error-nombreCompleto"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <span class="error-message" id="error-email"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasena" name="contrasena" autocomplete="new-password">
+            <span class="error-message" id="error-contrasena"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="repetirContrasena">Repetir contraseña</label>
+            <input type="password" id="repetirContrasena" name="repetirContrasena" autocomplete="new-password">
+            <span class="error-message" id="error-repetirContrasena"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="edad">Edad</label>
+            <input type="number" id="edad" name="edad" min="18" autocomplete="off">
+            <span class="error-message" id="error-edad"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+            <span class="error-message" id="error-telefono"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="direccion">Dirección</label>
+            <input type="text" id="direccion" name="direccion" autocomplete="street-address">
+            <span class="error-message" id="error-direccion"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="ciudad">Ciudad</label>
+            <input type="text" id="ciudad" name="ciudad" autocomplete="address-level2">
+            <span class="error-message" id="error-ciudad"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="codigoPostal">Código postal</label>
+            <input type="text" id="codigoPostal" name="codigoPostal" autocomplete="postal-code">
+            <span class="error-message" id="error-codigoPostal"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="dni">DNI</label>
+            <input type="text" id="dni" name="dni" autocomplete="off">
+            <span class="error-message" id="error-dni"></span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="submit-btn">Enviar</button>
+          </div>
+
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Enlaces de pie de página">
+        <a href="#">Contacto</a>
+        <a href="subscription.html">Suscripción</a>
+        <a href="#">Términos y condiciones</a>
+        <a href="#">Política de privacidad</a>
+        <a href="#">Acerca de</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/subscription.js" defer></script>
+</body>
+</html>
