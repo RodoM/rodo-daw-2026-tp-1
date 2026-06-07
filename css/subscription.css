@@ -1,0 +1,128 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+a.brand-name {
+  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+
+a.brand-name:hover {
+  text-decoration: none;
+  color: #dddddd;
+}
+
+.subscription {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 1.5rem 1rem;
+  margin: 1.5rem auto;
+  max-width: 900px;
+}
+
+.form-title {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  color: #1a1a1a;
+}
+
+#subscription-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.form-field label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-field input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cccccc;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  color: #1a1a1a;
+  background-color: #fafafa;
+  transition: border-color 0.15s;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: #662938;
+  background-color: #ffffff;
+}
+
+.form-field input.input-error {
+  border-color: #c0392b;
+}
+
+.error-message {
+  display: none;
+  font-size: 0.8125rem;
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.error-message.visible {
+  display: block;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.submit-btn {
+  background-color: #662938;
+  color: #ffffff;
+  padding: 0.625rem 2.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  font-family: inherit;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.15s;
+}
+
+.submit-btn:hover {
+  background-color: #4a1c28;
+}
+
+@media (min-width: 768px) {
+
+  .subscription {
+    padding: 2rem 2.5rem;
+  }
+
+  #subscription-form {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem 2rem;
+  }
+
+  .form-title,
+  .form-actions {
+    grid-column: 1 / -1;
+  }
+
+}
